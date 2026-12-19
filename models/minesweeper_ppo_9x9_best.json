@@ -1,0 +1,8 @@
+{
+  "run": 473,
+  "episodes": 1000,
+  "wins": 958,
+  "win_rate": 95.8,
+  "avg_reward": 3.2463401408450707,
+  "avg_steps": 19.599
+}
